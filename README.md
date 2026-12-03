@@ -1,5 +1,7 @@
 # Spoken-Audio QC: inspecting generated speech before it ships
 
+Japanese summary: [README.ja.md](README.ja.md)
+
 A working method for quality-checking AI-generated spoken audio (TTS narration) before publication, distilled from an ongoing production line: a Japanese reading-video series in which every episode is synthesised per line, inspected, and only then published. The catalogue keeps its defect cases — including the checks that *failed to catch* a defect — because the failures are the useful part.
 
 The one-sentence version: **do not audit audio with a transcript of that same audio.** ASR normalises broken speech back into the expected text, ignores non-speech entirely, and — in the worst case below — its errors were used to dismiss a real defect as an ASR artefact. The transcript is one signal. The waveform is the ground truth.
